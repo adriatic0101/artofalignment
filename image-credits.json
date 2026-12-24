@@ -232,6 +232,66 @@
       "changes": "Downloaded at web resolution. Homepage display uses a panoramic crop and subtle CSS desaturation/warmth; no retouching or generated content.",
       "verified_on": "2026-12-24",
       "subject": "Group of ballet students training at studio barres. Editorial context; no research participation implied."
+    },
+    {
+      "filename": "public/images/injuries/ankle-mri-sources/sagittal-pd-08.jpg",
+      "original_source_url": "https://nccommons.org/wiki/File:Normal_ankle_MRI_(Radiopaedia_43117-46403_Sagittal_PD_8).jpg",
+      "download_url": "https://nccommons.org/m/c/cb/Normal_ankle_MRI_%28Radiopaedia_43117-46403_Sagittal_PD_8%29.jpg",
+      "creator": "Andrew Dixon / Radiopaedia.org",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "required_attribution": "Normal ankle MRI, Andrew Dixon, Radiopaedia.org case 43117; retrieved via NC Commons. CC BY-NC-SA 3.0. Noncommercial use only; adaptations must retain the same license.",
+      "changes": "None; original published JPEG retained. No visible patient identifiers, arrows, watermarks or annotations.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/ankle-mri-sources/sagittal-pd-10.jpg",
+      "original_source_url": "https://nccommons.org/wiki/File:Normal_ankle_MRI_(Radiopaedia_43117-46403_Sagittal_PD_10).jpg",
+      "download_url": "https://nccommons.org/m/0/01/Normal_ankle_MRI_%28Radiopaedia_43117-46403_Sagittal_PD_10%29.jpg",
+      "creator": "Andrew Dixon / Radiopaedia.org",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "required_attribution": "Normal ankle MRI, Andrew Dixon, Radiopaedia.org case 43117; retrieved via NC Commons. CC BY-NC-SA 3.0. Noncommercial use only; adaptations must retain the same license.",
+      "changes": "None; original published JPEG retained. No visible patient identifiers, arrows, watermarks or annotations.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/ankle-mri-sources/sagittal-pd-13.jpg",
+      "original_source_url": "https://nccommons.org/wiki/File:Normal_ankle_MRI_(Radiopaedia_43117-46403_Sagittal_PD_13).jpg",
+      "download_url": "https://nccommons.org/m/4/40/Normal_ankle_MRI_%28Radiopaedia_43117-46403_Sagittal_PD_13%29.jpg",
+      "creator": "Andrew Dixon / Radiopaedia.org",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "required_attribution": "Normal ankle MRI, Andrew Dixon, Radiopaedia.org case 43117; retrieved via NC Commons. CC BY-NC-SA 3.0. Noncommercial use only; adaptations must retain the same license.",
+      "changes": "None; original published JPEG retained. No visible patient identifiers, arrows, watermarks or annotations.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/ankle-mri-sources/sagittal-pd-16.jpg",
+      "original_source_url": "https://nccommons.org/wiki/File:Normal_ankle_MRI_(Radiopaedia_43117-46403_Sagittal_PD_16).jpg",
+      "download_url": "https://nccommons.org/m/6/68/Normal_ankle_MRI_%28Radiopaedia_43117-46403_Sagittal_PD_16%29.jpg",
+      "creator": "Andrew Dixon / Radiopaedia.org",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "required_attribution": "Normal ankle MRI, Andrew Dixon, Radiopaedia.org case 43117; retrieved via NC Commons. CC BY-NC-SA 3.0. Noncommercial use only; adaptations must retain the same license.",
+      "changes": "None; original published JPEG retained. No visible patient identifiers, arrows, watermarks or annotations.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/ankle-mri-panorama.jpg",
+      "original_source_url": "https://radiopaedia.org/cases/normal-ankle-mri",
+      "creator": "Andrew Dixon / Radiopaedia.org; panoramic arrangement by The Art of Alignment",
+      "license": "CC BY-NC-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "required_attribution": "Adapted from Normal ankle MRI, Andrew Dixon, Radiopaedia.org case 43117, via NC Commons. Four sagittal PD slices (8, 10, 13, 16). Composite licensed CC BY-NC-SA 3.0: noncommercial use only, with attribution and share-alike.",
+      "changes": "Four authentic published MRI slices arranged horizontally at 1440 × 300 on black with 8 px separators. Uniform proportional downscaling; proximal upper field cropped by approximately 175 source pixels, retaining ankle joints, talus, calcaneus and plantar tissues. No synthesized anatomy, retouching, diagnostic overlays or tonal changes. Normal-reference imaging, not a claimed injury diagnosis or dancer patient.",
+      "verified_on": "2026-12-24",
+      "source_files": [
+        "public/images/injuries/ankle-mri-sources/sagittal-pd-08.jpg",
+        "public/images/injuries/ankle-mri-sources/sagittal-pd-10.jpg",
+        "public/images/injuries/ankle-mri-sources/sagittal-pd-13.jpg",
+        "public/images/injuries/ankle-mri-sources/sagittal-pd-16.jpg"
+      ]
     }
   ]
 }
