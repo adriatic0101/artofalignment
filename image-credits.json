@@ -208,6 +208,30 @@
       "changes": "None; original file preserved.",
       "verified_on": "2026-12-24",
       "required_attribution": "Injurymap, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Ankle_Sprain.jpg"
+    },
+    {
+      "filename": "public/images/dance/homepage/articulated-feet.jpg",
+      "original_source_url": "https://www.pexels.com/photo/crop-woman-bending-foot-in-studio-7318787/",
+      "download_url": "https://images.pexels.com/photos/7318787/pexels-photo-7318787.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "creator": "MART PRODUCTION",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "required_attribution": "MART PRODUCTION / Pexels. Attribution is appreciated but not required by the Pexels License.",
+      "changes": "Downloaded at web resolution. Homepage display uses a panoramic crop and subtle CSS desaturation/warmth; no retouching or generated content.",
+      "verified_on": "2026-12-24",
+      "subject": "Barefoot dancer articulating the foot in a studio."
+    },
+    {
+      "filename": "public/images/dance/homepage/group-barre.jpg",
+      "original_source_url": "https://www.pexels.com/photo/children-in-ballet-studio-6715772/",
+      "download_url": "https://images.pexels.com/photos/6715772/pexels-photo-6715772.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "creator": "cottonbro studio",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "required_attribution": "cottonbro studio / Pexels. Attribution is appreciated but not required by the Pexels License.",
+      "changes": "Downloaded at web resolution. Homepage display uses a panoramic crop and subtle CSS desaturation/warmth; no retouching or generated content.",
+      "verified_on": "2026-12-24",
+      "subject": "Group of ballet students training at studio barres. Editorial context; no research participation implied."
     }
   ]
 }

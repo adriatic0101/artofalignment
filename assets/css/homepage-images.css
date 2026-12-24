@@ -1,0 +1,17 @@
+/* Only verified replacement photos; existing grid, row sizing and pending images stay unchanged. */
+.homepage-topics .topic-anatomy img,
+.homepage-topics .topic-research img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(.72) sepia(.12) contrast(.97);
+}
+
+.homepage-topics .topic-anatomy img { object-position: 50% 90%; }
+.homepage-topics .topic-research img { object-position: 50% 12%; }
+
+@media (max-width: 900px) {
+  .homepage-topics .topic-anatomy img { object-position: 57% 88%; }
+  .homepage-topics .topic-research img { object-position: 50% 18%; }
+}
