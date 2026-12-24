@@ -1,0 +1,213 @@
+{
+  "images": [
+    {
+      "filename": "public/images/anatomy/foot-bones.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:812_Bones_of_the_Foot.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/812_Bones_of_the_Foot.jpg",
+      "creator": "OpenStax College",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "required_attribution": "OpenStax College, CC BY 3.0. https://commons.wikimedia.org/wiki/File:812_Bones_of_the_Foot.jpg",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/leg-muscles.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes.jpg",
+      "creator": "OpenStax",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "required_attribution": "OpenStax, CC BY 4.0. https://commons.wikimedia.org/wiki/File:1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes.jpg",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/intrinsic-muscles.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:1124_Intrinsic_Muscles_of_the_Foot.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/1124_Intrinsic_Muscles_of_the_Foot.jpg",
+      "creator": "OpenStax",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "required_attribution": "OpenStax, CC BY 4.0. https://commons.wikimedia.org/wiki/File:1124_Intrinsic_Muscles_of_the_Foot.jpg",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/posterior-tendons.png",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Gray438.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gray438.png",
+      "creator": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "required_attribution": "Henry Vandyke Carter, Public domain. https://commons.wikimedia.org/wiki/File:Gray438.png",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/medial-ligaments.png",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Gray354.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Gray354.png",
+      "creator": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "required_attribution": "Henry Vandyke Carter, Public domain. https://commons.wikimedia.org/wiki/File:Gray354.png",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/lateral-ligaments.png",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Gray355.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gray355.png",
+      "creator": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "required_attribution": "Henry Vandyke Carter, Public domain. https://commons.wikimedia.org/wiki/File:Gray355.png",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/achilles-tendonitis.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Achilles_tendonitis.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Achilles_tendonitis.jpg",
+      "creator": "Injurymap",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "required_attribution": "Injurymap, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Achilles_tendonitis.jpg",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/metatarsal-stress-fracture.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Stress_fracture_of_the_second_metatarsal_bone1.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Stress_fracture_of_the_second_metatarsal_bone1.jpg",
+      "creator": "Personalo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "required_attribution": "Personalo at English Wikipedia",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/os-trigonum.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Os_trigonum2.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Os_trigonum2.jpg",
+      "creator": "JakobSteenberg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "required_attribution": "JakobSteenberg, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Os_trigonum2.jpg",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/big-toe-joint-radiograph.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Hallux_rigidus_86M_-_CR_ap_-_001.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hallux_rigidus_86M_-_CR_ap_-_001.jpg",
+      "creator": "Hellerhoff",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "required_attribution": "Hellerhoff, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hallux_rigidus_86M_-_CR_ap_-_001.jpg",
+      "changes": "None; original file and labels preserved.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/plantar-fascia-atlas.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Sobo_1909_309.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sobo_1909_309.png",
+      "creator": "Dr. Johannes Sobotta",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Converted to JPEG at full original 1311 × 2328 dimensions to reduce file size. No cropping or label changes.",
+      "required_attribution": "Dr. Johannes Sobotta, Public domain. https://commons.wikimedia.org/wiki/File:Sobo_1909_309.png",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/plantar-fascia.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Arch_tendonitis.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Arch_tendonitis.jpg",
+      "creator": "Injurymap",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "None; original file and labels preserved.",
+      "required_attribution": "Injurymap, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Arch_tendonitis.jpg",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/medial-arch.png",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Gray290.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Gray290.png",
+      "creator": "Henry Vandyke Carter",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "None; original file and labels preserved.",
+      "required_attribution": "Henry Vandyke Carter, Public domain. https://commons.wikimedia.org/wiki/File:Gray290.png",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/dorsiflexion-plantarflexion.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Dorsiplantar.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dorsiplantar.jpg",
+      "creator": "Connexions",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "None; original file and labels preserved.",
+      "required_attribution": "Connexions, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Dorsiplantar.jpg",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/anatomy/eversion-inversion.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Eversion_and_inversion.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Eversion_and_inversion.jpg",
+      "creator": "Connexions",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "None; original file and labels preserved.",
+      "required_attribution": "Connexions, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Eversion_and_inversion.jpg",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/dance/pointe-shoes.jpg",
+      "original_source_url": "https://www.pexels.com/photo/a-woman-wearing-ballet-shoes-8463090/",
+      "download_url": "https://images.pexels.com/photos/8463090/pexels-photo-8463090.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "creator": "MART PRODUCTION",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "required_attribution": "MART PRODUCTION / Pexels. Attribution is appreciated but not required by the Pexels License.",
+      "changes": "Downloaded at a web-optimized resolution. Display crop only on decorative placements.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/dance/contemporary-dancer.jpg",
+      "original_source_url": "https://www.pexels.com/photo/a-woman-dancing-on-the-studio-7050321/",
+      "download_url": "https://images.pexels.com/photos/7050321/pexels-photo-7050321.jpeg?auto=compress&cs=tinysrgb&w=1400",
+      "creator": "Jean-Daniel Francoeur",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "required_attribution": "Jean-Daniel Francoeur / Pexels. Attribution is appreciated but not required by the Pexels License.",
+      "changes": "Downloaded at a web-optimized resolution. Display crop only on decorative placements.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/dance/studio-training.jpg",
+      "original_source_url": "https://www.pexels.com/photo/contemporary-dancer-in-motion-in-studio-30742643/",
+      "download_url": "https://images.pexels.com/photos/30742643/pexels-photo-30742643.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "creator": "Cathy B.",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "required_attribution": "Cathy B. / Pexels. Attribution is appreciated but not required by the Pexels License.",
+      "changes": "Downloaded at a web-optimized resolution. Display crop only on decorative placements.",
+      "verified_on": "2026-12-24"
+    },
+    {
+      "filename": "public/images/injuries/ankle-sprain-illustration.jpg",
+      "original_source_url": "https://commons.wikimedia.org/wiki/File:Ankle_Sprain.jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ankle_Sprain.jpg",
+      "creator": "Injurymap",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "None; original file preserved.",
+      "verified_on": "2026-12-24",
+      "required_attribution": "Injurymap, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Ankle_Sprain.jpg"
+    }
+  ]
+}
